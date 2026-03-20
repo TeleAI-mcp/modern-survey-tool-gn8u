@@ -1,2 +1,3 @@
-# modern-survey-tool-gn8u
+# Modern Survey Tool Gn8U
+
 A repository to test GitHub automation for issue management.
